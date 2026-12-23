@@ -151,7 +151,7 @@ main { min-height: 70vh; outline: none; }
 .slogan p { font: 800 clamp(1.3rem, 3vw, 2rem)/1.4 var(--f-display); margin: 0 auto 6px; max-width: 30em; }
 
 /* ---------- cards, forms ---------- */
-.page { padding: 34px 0 60px; }
+.page { padding-top: 34px; padding-bottom: 60px; }
 .panel { background: #fff; border: 1.5px solid var(--line); border-radius: var(--r-lg); padding: 26px; }
 .auth { max-width: 520px; margin: 0 auto; }
 .auth.wide { max-width: 860px; }
@@ -439,6 +439,7 @@ h2 { color: var(--ink); }
 @media (max-width: 860px) { .hero .wrap { padding-top: 36px !important; padding-bottom: 44px !important; } .hero-logo { order: -1; } .hero-logo img { width: 190px; } }
 .pline textarea.short { min-height: 180px; }
 .spread .sum.op p { min-height: 124px; }
+.ann-req{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0 1rem}.ann-req th,.ann-req td{border:1px solid rgba(255,255,255,.16);padding:.45rem .6rem;text-align:start;vertical-align:top}.ann-req th{background:rgba(232,185,74,.16);color:#F2CF73;font-weight:700}.ann-req td{color:#eef6f4}.tablewrap{overflow-x:auto}.ann + .ann{margin-top:1.6rem}.ann-main,.ann-side{min-width:0}@media (max-width:600px){.ann-req{font-size:.82rem}.ann-req th,.ann-req td{padding:.35rem .4rem}}
 </style>
 </head>
 <body>
@@ -471,6 +472,18 @@ window.I18N = {
     dir: 'rtl', other: 'English', league: 'دوري الأنجال لتحدي القراءة', school: 'مدارس الأنجال الأهلية',
     nav_home: 'الرئيسية',
     nav_news: 'الإعلانات',
+    ann2: { kicker: 'إعلان جائزة خارجية', edition: 'الدورة الثانية · 1448هـ (2026م)', title: 'جائزة «الأحساء تقرأ»',
+      org: 'الموسى الخيرية بالشراكة مع الإدارة العامة للتعليم بالأحساء · شعارها: «معاً نقرأ، معاً نرتقي»',
+      deadline_l: 'بدء رفع الملخصات', deadline: '28 مارس 2027', days_left: 'بقي {n} يوماً', closed: 'بدأ رفع الملخصات',
+      about_h: 'أحساء قارئة، مدينة تعلّم', about: 'مبادرة ثقافية وتعليمية تهدف إلى تعزيز ثقافة القراءة ونشرها بين أفراد المجتمع، وتمكين الطلبة من بناء مجتمعٍ قارئٍ ومبدع، لتكون الأحساء مدينة تعلّم عالمية.',
+      who_h: 'الفئة المستهدفة', who: 'طلبة المدارس والجامعات في محافظة الأحساء من جميع المراحل (ابتدائي، متوسط، ثانوي، جامعي)، وأفراد المجتمع بكافة شرائحهم.',
+      how_h: 'آلية المشاركة', how: ['التسجيل عبر منصة الجائزة <span dir="ltr">ahsaread.com</span> وتعبئة الاستمارة (الاسم، العمر، الفئة، الإقرار، والتوقيع).', 'قراءة كتب باللغة العربية أو مترجمة إليها، ورقية أو إلكترونية، في مجالات متنوعة (شرعية، أدبية، علمية، تاريخية…)، عدا كتب المناهج الدراسية.', 'تلخيص كل كتاب في صفحة واحدة وفق النموذج المعتمد: معلومات الكتاب، وفكرته وملخصه (لا يزيد على 150 كلمة)، وثلاثة استنباطات رئيسة على الأقل، وتاريخ إتمام القراءة.', 'رفع الملخصات مرقّمة حسب ترتيب الكتب في صفحة المشارك على المنصة، وفق الجدول الزمني المعلن.'],
+      req_h: 'المطلوب من الطلاب والجوائز (بنين / بنات)', req_cols: ['المرحلة', 'عدد الكتب', 'صفحات الكتاب', 'الجوائز: الأول · الثاني · الثالث'],
+      req: [['الابتدائية', '40 كتاباً', '10 – 40 صفحة', '10,000 · 8,000 · 5,000 ريال'], ['المتوسطة', '40 كتاباً', '40 – 60 صفحة', '12,000 · 10,000 · 8,000 ريال'], ['الثانوية', '40 كتاباً', '60 – 100 صفحة', '15,000 · 12,000 · 10,000 ريال']],
+      stages_h: 'الخط الزمني', stages: [['إطلاق الدورة الثانية', 'نوفمبر 2026'], ['بدء رفع الملخصات إلكترونياً', '28 مارس 2027'], ['تحكيم التصفيات الأولية', '18 أبريل 2027'], ['تحكيم التصفيات النهائية', '25 أبريل 2027'], ['الحفل الختامي وتسليم الجوائز', 'أكتوبر 2027']],
+      prize_l: 'جائزة المركز الأول (الثانوية)', prize: '15,000 ريال', prize_note: 'ثلاثة فائزين لكل مرحلة، للبنين والبنات.',
+      cta: 'سجّل في منصة الجائزة ↖', tip: 'ابدأ الآن: كل كتاب تلخّصه في دوري الأنجال تدريب مباشر على ملخصات «الأحساء تقرأ». اكتب بأسلوبك؛ فأصالة الملخصات تُفحص.',
+      source: 'الجائزة تنظمها جهة خارجية، والتسجيل عبر منصتها الرسمية. التفاصيل حسب دليل الجائزة؛ يُرجى مراجعة الموقع الرسمي لأي تحديث.' },
     ann: { kicker: 'إعلان مسابقة خارجية', edition: 'النسخة الثانية عشرة · <span dir="ltr">2026–2027</span>', title: 'مسابقة «أقرأ» — قسم القارئ العام',
       org: 'يطلقها مركز الملك عبدالعزيز الثقافي العالمي (إثراء) — مبادرة أرامكو السعودية',
       deadline_l: 'آخر موعد للتسجيل', deadline: '10 مارس 2027', days_left: 'بقي {n} يوماً', closed: 'انتهى التسجيل',
@@ -559,6 +572,18 @@ window.I18N = {
     dir: 'ltr', other: 'العربية', league: 'Al-Anjal Reading Challenge League', school: 'Al-Anjal Private Schools',
     nav_home: 'Home',
     nav_news: 'Announcements',
+    ann2: { kicker: 'External award', edition: '2nd edition · 1448 AH / 2026', title: 'Al-Ahsa Reads Award',
+      org: 'Al-Mousa Charity in partnership with the General Administration of Education in Al-Ahsa · “Together we read, together we rise”',
+      deadline_l: 'Summary uploads open', deadline: '28 March 2027', days_left: '{n} days left', closed: 'Uploads are open',
+      about_h: 'A reading Al-Ahsa, a learning city', about: 'A cultural and educational initiative that spreads a culture of reading across the community and empowers students to build a creative, reading society, so that Al-Ahsa becomes a global learning city.',
+      who_h: 'Who can take part', who: 'School and university students in Al-Ahsa at every stage (primary, intermediate, secondary, university), and all members of the community.',
+      how_h: 'How to take part', how: ['Register on the award platform <span dir="ltr">ahsaread.com</span> and complete the form (name, age, category, declaration and signature).', 'Read books written in or translated into Arabic, print or e-books, on varied subjects — school textbooks are excluded.', 'Summarise each book on one page using the official template: book details, its idea and summary (150 words max), at least three key takeaways, and the date you finished.', 'Upload your numbered summaries to your participant page on the platform, following the published timeline.'],
+      req_h: 'What students need, and prizes (boys / girls)', req_cols: ['Stage', 'Books', 'Pages per book', 'Prizes: 1st · 2nd · 3rd'],
+      req: [['Primary', '40 books', '10 – 40 pages', 'SAR 10,000 · 8,000 · 5,000'], ['Intermediate', '40 books', '40 – 60 pages', 'SAR 12,000 · 10,000 · 8,000'], ['Secondary', '40 books', '60 – 100 pages', 'SAR 15,000 · 12,000 · 10,000']],
+      stages_h: 'Timeline', stages: [['Second edition launched', 'November 2026'], ['Online summary uploads begin', '28 March 2027'], ['Preliminary judging', '18 April 2027'], ['Final judging', '25 April 2027'], ['Closing ceremony and prizes', 'October 2027']],
+      prize_l: '1st place (secondary)', prize: 'SAR 15,000', prize_note: 'Three winners per stage, for boys and for girls.',
+      cta: 'Register on the award platform ↗', tip: 'Start now: every book you summarise in the Al-Anjal Reading League is practice for the Al-Ahsa Reads summaries. Write in your own words — originality is checked.',
+      source: 'This award is run by an external organisation; registration is on its official platform. Details follow the award guide — please check the official site for updates.' },
     ann: { kicker: 'External competition', edition: '12th edition · 2026–2027', title: 'Iqraa Competition — General Reader category',
       org: 'Run by the King Abdulaziz Center for World Culture (Ithra) — a Saudi Aramco initiative',
       deadline_l: 'Registration closes', deadline: '10 March 2027', days_left: '{n} days left', closed: 'Registration closed',
@@ -739,6 +764,7 @@ window.I18N = {
   const secName = (s) => t('sec_' + s);
   const gradeOpts = (sel = '', blank = true) => (blank ? `<option value="">${t('choose')}</option>` : '') + Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}" ${String(sel) === String(i + 1) ? 'selected' : ''}>${gradeName(i + 1)}</option>`).join('');
   const AR_ORD = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر'];
+  function gcl(x) { return gradeName(x.grade) + (x.class_name ? ` (${x.class_name})` : ''); }
   function gradeName(n) { n = Number(n); return S.lang === 'ar' ? `الصف ${AR_ORD[n - 1] || n}` : `Grade ${n}`; }
   const studentName = (s) => (S.lang === 'ar' ? s.name_ar : s.name_en) || s.name_en || s.name_ar;
   const formData = (form) => Object.fromEntries(new FormData(form).entries());
@@ -841,13 +867,15 @@ window.I18N = {
 
   // ---------- announcements: Ithra "Iqraa" competition (external) ----------
   const IQRAA = { url: 'https://www.ireadaward.com', deadline: '2027-03-10T23:59:59+03:00' };
-  function announceSection(full) {
-    const a = T().ann;
-    const days = Math.ceil((new Date(IQRAA.deadline) - new Date()) / 864e5);
+  const AHSA = { url: 'https://ahsaread.com/', host: 'ahsaread.com', deadline: '2027-03-28T00:00:00+03:00', qrname: 'qr-ahsa-reads.png' };
+  IQRAA.host = 'ireadaward.com'; IQRAA.qrname = 'qr-iqraa-ithra.png';
+  const ANNS = () => [[T().ann2, AHSA], [T().ann, IQRAA]];
+  function annArticle(a, C) {
+    const days = Math.ceil((new Date(C.deadline) - new Date()) / 864e5);
     const left = days > 0 ? a.days_left.replace('{n}', fmtNum(days)) : a.closed;
-    return `<section class="band ann-band" id="news"><div class="wrap">
-      ${full ? `<h1 class="ann-page-h">${t('nav_news')}</h1>` : `<p class="ann-kicker">📣 ${a.kicker}</p>`}
-      <article class="ann">
+    const req = a.req ? `<h3>${a.req_h}</h3><div class="tablewrap"><table class="ann-req"><thead><tr>${a.req_cols.map((c) => `<th>${c}</th>`).join('')}</tr></thead>
+          <tbody>${a.req.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
+    return `<article class="ann">
         <div class="ann-main">
           <span class="ann-tag">${a.edition}</span>
           <h2>${a.title}</h2>
@@ -857,25 +885,34 @@ window.I18N = {
           <h3>${a.who_h}</h3><p>${a.who}</p>
           <h3>${a.how_h}</h3>
           <ol class="ann-how">${a.how.map((x) => `<li>${x}</li>`).join('')}</ol>
+          ${req}
           <h3>${a.stages_h}</h3>
           <ol class="ann-stages">${a.stages.map(([n, d]) => `<li><b>${n}</b><span class="ltr-num">${d}</span></li>`).join('')}</ol>
           <p class="small muted">${a.source}</p>
         </div>
         <aside class="ann-side">
           <div class="ann-prize"><span>${a.prize_l}</span><b>${a.prize}</b><small>${a.prize_note}</small></div>
-          <div class="ann-qr"><div data-qr="${IQRAA.url}" data-size="170" role="img" aria-label="QR → ${IQRAA.url}"></div>
-            <a class="btn sun" href="${IQRAA.url}" target="_blank" rel="noopener">${a.cta}</a>
-            <span class="small ltr">ireadaward.com</span>
-            <button class="linkbtn" type="button" data-qrdl="${IQRAA.url}" data-name="qr-iqraa-ithra.png">${t('lib_download')}</button></div>
+          <div class="ann-qr"><div data-qr="${C.url}" data-size="170" role="img" aria-label="QR → ${C.url}"></div>
+            <a class="btn sun" href="${C.url}" target="_blank" rel="noopener">${a.cta}</a>
+            <span class="small ltr">${C.host}</span>
+            <button class="linkbtn" type="button" data-qrdl="${C.url}" data-name="${C.qrname}">${t('lib_download')}</button></div>
           <p class="ann-tip">💡 ${a.tip}</p>
         </aside>
-      </article></div></section>`;
+      </article>`;
+  }
+  function announceSection(full) {
+    const list = ANNS();
+    return `<section class="band ann-band" id="news"><div class="wrap">
+      ${full ? `<h1 class="ann-page-h">${t('nav_news')}</h1>` : `<p class="ann-kicker">📣 ${list[0][0].kicker}</p>`}
+      ${list.map(([a, C]) => annArticle(a, C)).join('')}
+      </div></section>`;
   }
   function annBanner() {
-    const a = T().ann;
-    const days = Math.ceil((new Date(IQRAA.deadline) - new Date()) / 864e5);
-    if (days <= 0) return '';
-    return `<a class="ann-strip" href="#/news"><span>📣 <b>${a.title}</b> — ${a.deadline_l}: ${a.deadline}</span><em>${a.days_left.replace('{n}', fmtNum(days))} ›</em></a>`;
+    return ANNS().map(([a, C]) => {
+      const days = Math.ceil((new Date(C.deadline) - new Date()) / 864e5);
+      if (days <= 0) return '';
+      return `<a class="ann-strip" href="#/news"><span>📣 <b>${a.title}</b> — ${a.deadline_l}: ${a.deadline}</span><em>${a.days_left.replace('{n}', fmtNum(days))} ›</em></a>`;
+    }).join('');
   }
   function viewNews() { main.innerHTML = announceSection(true); if (typeof renderQRs === 'function') renderQRs(main); }
   function viewLibrary() { main.innerHTML = librarySection(); renderQRs(main); }
@@ -1015,7 +1052,7 @@ window.I18N = {
           <span class="autonote">✓ ${t('autofilled')}</span>
           <div class="pline two"><label for="f_issued_in">${t('issued_in')}</label>${ed('issued_in', 'maxlength="120"')}<label for="f_issued_date">${t('issued_date')}</label>${editable ? `<input id="f_issued_date" name="issued_date" type="date" value="${esc(v.issued_date || '')}" max="${today()}">` : ro(v.issued_date)}<span class="msg"></span></div>
           ${line('n', t('f_name'), ro(sub ? sub.student_name : (st.section === 'arabic' ? st.name_ar : st.name_en)))}
-          ${line('c', t('f_class'), ro(sub ? sub.class_label : st.grade + st.class_name))}
+          ${line('c', t('f_class'), ro(sub ? sub.class_label : gcl(st)))}
           ${line('s', t('f_school'), ro(school))}
           ${line('supervisor_name', t('f_supervisor'), ed('supervisor_name', 'maxlength="80" required'))}
           <div class="spine-mark" aria-hidden="true"><i></i><i></i></div>
@@ -1060,7 +1097,7 @@ window.I18N = {
     const st = S.me.student;
     const roRow = (k, v) => `<div class="field"><label>${k}</label><div class="ro" style="padding:11px 0;font-weight:600">${esc(v)}</div></div>`;
     main.innerHTML = `<div class="wrap page"><div class="auth wide panel"><h1 style="font-size:2rem">${t('profile_title')}</h1>
-      <div class="grid2">${roRow(t('name_ar'), st.name_ar)}${roRow(t('name_en'), st.name_en)}${roRow(t('student_number'), st.student_number)}${roRow(t('grade'), st.grade + st.class_name)}${roRow(t('section'), secName(st.section))}${roRow(t('email'), S.me.email)}</div>
+      <div class="grid2">${roRow(t('name_ar'), st.name_ar)}${roRow(t('name_en'), st.name_en)}${roRow(t('student_number'), st.student_number)}${roRow(t('grade'), gcl(st))}${roRow(t('section'), secName(st.section))}${roRow(t('email'), S.me.email)}</div>
       <p class="small muted">${t('profile_locked')}</p>
       <form id="profForm" novalidate><div class="alert bad form-alert" hidden></div><div class="grid2">
         ${field('student_mobile', t('student_mobile'), inp('student_mobile', `type="tel" dir="ltr" value="${esc(st.student_mobile)}"`))}
@@ -1133,7 +1170,7 @@ window.I18N = {
   function reviewCard(s, showStudent = true) {
     return `<article class="review-card" data-id="${s.id}"><header><div><h3 style="margin:0">${esc(s.book_title)}</h3>
       <div class="meta"><span>${t('author')}: ${esc(s.author)}</span><span>${t('publisher')}: ${esc(s.publisher)}</span><span>${t('pages')}: ${fmtNum(s.pages)}</span><span>${t('completion_date')}: <span class="ltr">${esc(s.completion_date)}</span></span></div></div>${chip(s.status)}</header>
-      ${showStudent ? `<div class="meta"><a href="#/admin/student/${s.student_id}"><b>${esc(s.name_ar)}</b> · <span class="ltr">${esc(s.name_en)}</span></a><span>${esc(s.grade + s.class_name)} · ${secName(s.section)}</span><span>${t('f_supervisor')}: ${esc(s.supervisor_name)}</span></div>` : ''}
+      ${showStudent ? `<div class="meta"><a href="#/admin/student/${s.student_id}"><b>${esc(s.name_ar)}</b> · <span class="ltr">${esc(s.name_en)}</span></a><span>${esc(gcl(s))} · ${secName(s.section)}</span><span>${t('f_supervisor')}: ${esc(s.supervisor_name)}</span></div>` : ''}
       <div class="sum">${esc(s.summary)}</div>
       ${s.opinion ? `<p class="small" style="margin:0 0 4px;font-weight:700">${t('opinion')}</p><div class="sum">${esc(s.opinion)}</div>` : ''}
       ${s.reviewer ? `<div class="meta small"><span>✓ ${esc(s.reviewer)} · <span class="ltr">${esc(s.reviewed_at || '')}</span></span></div>` : ''}
@@ -1207,10 +1244,10 @@ window.I18N = {
       const rk = r[sec]; const conf = confirmed(sec);
       const pre = conf.length ? conf.map((w) => w.student_id) : rk.filter((x) => x.rank <= 3).slice(0, 3).map((x) => x.student_id);
       return `<section class="panel sec-${sec === 'arabic' ? 'ar' : 'in'}"><h3>${secName(sec)} · ${monthName(month)}</h3>
-        ${conf.length ? `<p class="small" style="font-weight:700">${t('confirmed_winners')}</p><ol class="podium-list">${conf.map((w) => `<li><b>${w.rank}</b><span>${esc(w.name_ar)}<span class="sub ltr">${esc(w.name_en)} · ${esc(w.grade + w.class_name)} · ${fmtNum(w.books_count)} ${t('books')}</span></span></li>`).join('')}</ol>` : ''}
+        ${conf.length ? `<p class="small" style="font-weight:700">${t('confirmed_winners')}</p><ol class="podium-list">${conf.map((w) => `<li><b>${w.rank}</b><span>${esc(w.name_ar)}<span class="sub ltr">${esc(w.name_en)} · ${esc(gcl(w))} · ${fmtNum(w.books_count)} ${t('books')}</span></span></li>`).join('')}</ol>` : ''}
         ${rk.length ? `<form data-sec="${sec}"><p class="small muted">${t('pick_winners')}</p><div class="tbl-wrap"><table><thead><tr><th></th><th>${t('rank')}</th><th>${t('student')}</th><th>${t('grade')}</th><th>${t('books')}</th><th>${t('pages')}</th></tr></thead><tbody>
           ${rk.map((x) => `<tr class="${x.rank <= 3 ? 'top' : ''}"><td><input type="checkbox" name="w" value="${x.student_id}" ${pre.includes(x.student_id) ? 'checked' : ''} aria-label="${esc(x.name_en)}"></td><td><b>${x.rank}</b>${rk.filter((y) => y.rank === x.rank).length > 1 ? ` <span class="chip pending">${t('tie')}</span>` : ''}</td>
-          <td>${esc(x.name_ar)}<span class="sub ltr">${esc(x.name_en)}</span></td><td>${esc(x.grade + x.class_name)}</td><td><b>${fmtNum(x.books)}</b></td><td>${fmtNum(x.pages)}</td></tr>`).join('')}
+          <td>${esc(x.name_ar)}<span class="sub ltr">${esc(x.name_en)}</span></td><td>${esc(gcl(x))}</td><td><b>${fmtNum(x.books)}</b></td><td>${fmtNum(x.pages)}</td></tr>`).join('')}
           </tbody></table></div><div class="formbar"><button class="btn sm" type="submit">${t('confirm_winners')}</button></div></form>` : `<p class="empty">${t('no_ranking')}</p>`}</section>`;
     };
     const box = adminShell('competition', `<div class="toolbar"><div class="field" style="max-width:240px"><label for="f_cm">${t('month')}</label><input type="month" id="f_cm" value="${month}"></div></div>
@@ -1241,8 +1278,8 @@ window.I18N = {
         <div class="legend"><span style="--c:var(--purple)">${t('sec_arabic')}</span><span style="--c:var(--teal)">${t('sec_international')}</span></div>` : `<p class="empty">—</p>`}</section>
       <section class="panel"><h3>${t('sections_cmp')}</h3>${['arabic', 'international'].map((s) => { const x = sec[s] || {}; return `<div class="sec-${s === 'arabic' ? 'ar' : 'in'}" style="margin-bottom:14px"><h3 style="font-size:1rem;margin:0">${secName(s)}</h3>
         <p class="small" style="margin:0">${t('k_students')}: <b>${fmtNum(x.students)}</b> · ${t('k_participating')}: <b>${fmtNum(x.active)}</b> · ${t('k_approved')}: <b>${fmtNum(x.books)}</b> · ${t('pages')}: <b>${fmtNum(x.pages)}</b></p></div>`; }).join('')}</section></div>
-      <div class="twocol"><section class="panel"><h3>${t('by_class')}</h3>${r.by_class.map((c) => `<div class="hbar"><span>${esc(c.grade + c.class_name)} <small class="muted">${c.section === 'arabic' ? 'ع' : 'Int'}</small></span><i style="width:${(c.books / maxC) * 100}%;background:${c.section === 'arabic' ? 'var(--purple)' : 'var(--teal)'}"></i><b>${fmtNum(c.books)}</b></div>`).join('') || '—'}</section>
-      <section class="panel"><h3>${t('top_readers')}</h3><ol class="podium-list">${r.top_readers.map((x, i) => `<li style="${i > 2 ? 'background:var(--wash)' : ''}"><b>${i + 1}</b><span><a href="#/admin/student/${x.id}">${esc(x.name_ar)}</a><span class="sub">${esc(x.grade + x.class_name)} · ${secName(x.section)} · ${fmtNum(x.books)} ${t('books')} · ${fmtNum(x.pages)} ${t('pages')}</span></span></li>`).join('') || '—'}</ol></section></div>`);
+      <div class="twocol"><section class="panel"><h3>${t('by_class')}</h3>${r.by_class.map((c) => `<div class="hbar"><span>${esc(gcl(c))} <small class="muted">${c.section === 'arabic' ? 'ع' : 'Int'}</small></span><i style="width:${(c.books / maxC) * 100}%;background:${c.section === 'arabic' ? 'var(--purple)' : 'var(--teal)'}"></i><b>${fmtNum(c.books)}</b></div>`).join('') || '—'}</section>
+      <section class="panel"><h3>${t('top_readers')}</h3><ol class="podium-list">${r.top_readers.map((x, i) => `<li style="${i > 2 ? 'background:var(--wash)' : ''}"><b>${i + 1}</b><span><a href="#/admin/student/${x.id}">${esc(x.name_ar)}</a><span class="sub">${esc(gcl(x))} · ${secName(x.section)} · ${fmtNum(x.books)} ${t('books')} · ${fmtNum(x.pages)} ${t('pages')}</span></span></li>`).join('') || '—'}</ol></section></div>`);
   }
 
   // =====================================================================
@@ -1434,7 +1471,7 @@ window.I18N = {
       const st = d.student;
       const rows = d.books.map((b, i) => `<tr><td>${i + 1}</td><td>${esc(b.book_title)}</td><td>${esc(b.author)}</td><td>${esc(b.publisher)}</td><td>${esc(b.pages)}</td><td>${esc(b.completion_date)}</td><td>${esc(PST[b.status][0])}</td></tr>`).join('');
       body = printHeader('سجل القراءة · Reading record') + `<section class="pcard" dir="rtl"><h2>${esc(st.name_ar)} <small dir="ltr">${esc(st.name_en)}</small></h2>
-        <p>الصف ${esc(st.grade + st.class_name)} — ${esc(XSECTION[st.section][0])} — المشرف: ${esc(st.supervisor_name || '—')}</p>
+        <p>الصف ${esc(gcl(st))} — ${esc(XSECTION[st.section][0])} — المشرف: ${esc(st.supervisor_name || '—')}</p>
         <div class="pkpis"><div><b>${d.stats.approved}</b>كتب مقبولة<br><small>Approved books</small></div><div><b>${d.stats.approved_pages}</b>صفحة<br><small>Pages</small></div><div><b>${d.stats.pending}</b>قيد المراجعة<br><small>Pending</small></div><div><b>${d.stats.wins.length}</b>تكريم شهري<br><small>Monthly awards</small></div></div></section>
         <table class="ptbl" dir="rtl"><thead><tr><th>#</th><th>عنوان الكتاب</th><th>المؤلف</th><th>دار النشر</th><th>الصفحات</th><th>تاريخ الإتمام</th><th>الحالة</th></tr></thead><tbody>${rows || '<tr><td colspan="7">لا توجد سجلات بعد</td></tr>'}</tbody></table>
         ${d.books.map((b) => '<div class="pb"></div>' + printForm(b)).join('')}`;
@@ -1443,7 +1480,7 @@ window.I18N = {
       const d = await api('GET', '/admin/export-data?' + params);
       const appr = d.books.filter((b) => b.status === 'approved');
       const rankTable = (sec, rk) => `<h3 class="ph3">${XSECTION[sec][0]} · ${XSECTION[sec][1]}</h3><table class="ptbl" dir="rtl"><thead><tr><th>المركز</th><th>الطالب</th><th>الصف</th><th>كتب مقبولة</th><th>صفحات</th></tr></thead><tbody>${
-        rk.slice(0, 20).map((x) => `<tr class="${x.rank <= 3 ? 'top' : ''}"><td>${x.rank}</td><td>${esc(x.name_ar)}<br><small dir="ltr">${esc(x.name_en)}</small></td><td>${esc(x.grade + x.class_name)}</td><td>${x.books}</td><td>${x.pages}</td></tr>`).join('') || '<tr><td colspan="5">لا توجد كتب مقبولة لهذا الشهر</td></tr>'}</tbody></table>`;
+        rk.slice(0, 20).map((x) => `<tr class="${x.rank <= 3 ? 'top' : ''}"><td>${x.rank}</td><td>${esc(x.name_ar)}<br><small dir="ltr">${esc(x.name_en)}</small></td><td>${esc(gcl(x))}</td><td>${x.books}</td><td>${x.pages}</td></tr>`).join('') || '<tr><td colspan="5">لا توجد كتب مقبولة لهذا الشهر</td></tr>'}</tbody></table>`;
       body = printHeader('تقرير المنافسة · Competition report') + `<section class="pcard" dir="rtl"><p><b>التصفية / Filter:</b> ${esc(describeFilters(d.filters))}</p>
         <p><b>شهر الترتيب / Ranking month:</b> ${esc(d.rank_month)} — <b>الطلاب:</b> ${d.students.length} — <b>كتب مقبولة:</b> ${appr.length} — <b>صفحات:</b> ${appr.reduce((s, b) => s + (b.pages || 0), 0)}</p>
         <p class="small muted">الترتيب يعتمد على عدد الكتب المقبولة التي أُتمّت قراءتها خلال الشهر، ثم عدد الصفحات عند التعادل. Ranking counts approved books finished in the month; pages break ties.</p></section>
@@ -1456,7 +1493,7 @@ window.I18N = {
   async function adminExports() {
     const students = await api('GET', '/admin/students');
     const box = adminShell('exports', `<p class="muted">${t('exp_note')}</p><div class="export-grid">
-      <section class="panel" style="--c:var(--blue)"><h3>${t('exp_student')}</h3><div class="field"><label for="f_es">${t('pick_student')}</label><select id="f_es"><option value="">${t('choose')}</option>${students.map((s) => `<option value="${s.id}">${esc(s.name_ar)} — ${esc(s.name_en)} (${esc(s.grade + s.class_name)})</option>`).join('')}</select></div>
+      <section class="panel" style="--c:var(--blue)"><h3>${t('exp_student')}</h3><div class="field"><label for="f_es">${t('pick_student')}</label><select id="f_es"><option value="">${t('choose')}</option>${students.map((s) => `<option value="${s.id}">${esc(s.name_ar)} — ${esc(s.name_en)} (${esc(gcl(s))})</option>`).join('')}</select></div>
         <div class="formbar"><button class="btn sm" id="es_x" type="button" data-export="student">${t('download_xlsx')}</button><a class="btn ghost sm" id="es_p" href="#/admin/exports">${t('print')}</a></div></section>
       <section class="panel" style="--c:var(--purple)"><h3>${t('exp_all')}</h3><p class="small muted">${fmtNum(students.length)} ${t('a_students')}</p><button class="btn sm" type="button" data-export="all">${t('download_xlsx')}</button></section>
       <section class="panel" style="--c:var(--teal)"><h3>${t('exp_filtered')}</h3><form id="expF" class="grid2">${filterSelects()}
